@@ -12,7 +12,7 @@ checking them against conservation laws. When the math doesn't balance, the
 premise is flagged.
 
 - **License**: CC0 1.0 Universal — public domain
-- **Dependencies**: none. Python 3.9+ stdlib only
+- **Dependencies**: none. Python 3.10+ stdlib only
 - **Tests**: 174, all passing
 
 ```bash
