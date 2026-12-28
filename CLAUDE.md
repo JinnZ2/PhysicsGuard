@@ -5,7 +5,7 @@
 PhysicsGuard is a physics-grounded logic verification system that detects corrupted or adversarial premises by translating natural language claims into physical constraint equations and checking them against conservation laws. When the math doesn't balance, the premise is flagged.
 
 - **License**: CC0 1.0 Universal (Public Domain)
-- **Language**: Python 3.9+ (standard library only — zero external dependencies)
+- **Language**: Python 3.10+ (standard library only — zero external dependencies)
 - **Repository**: github.com/JinnZ2/PhysicsGuard
 
 ## Repository Structure
@@ -50,7 +50,7 @@ PhysicsGuard/
 │   ├── v1_specification.md        # Original README w/ inline v1 source (was README.md)
 │   └── PLAN.md                    # Executed rewrite plan
 ├── FALSIFICATION_LOG.md           # Claim → run → result → edited claim record
-├── .github/workflows/ci.yml       # ruff + pytest on py3.9/3.11/3.12
+├── .github/workflows/ci.yml       # ruff + pytest on py3.10/3.11/3.12/3.x
 ├── pyproject.toml                 # Project metadata, pytest/ruff/mypy config
 ├── README.md                      # Current user-facing documentation
 ├── LICENSE                        # CC0 1.0 Universal
@@ -352,9 +352,9 @@ copies.
 
 Defined in `pyproject.toml`:
 - **pytest**: test discovery in `tests/`, 174 tests
-- **ruff**: Python 3.9 target, 120 char lines, E/F/W/I rules (E701 ignored)
-- **mypy**: Python 3.9, warns on `Any` returns
-- **CI** (`.github/workflows/ci.yml`): ruff + pytest on Python 3.9, 3.11, 3.12
+- **ruff**: Python 3.10 target, 120 char lines, E/F/W/I rules (E701 ignored)
+- **mypy**: Python 3.10, warns on `Any` returns
+- **CI** (`.github/workflows/ci.yml`): ruff + pytest on Python 3.10, 3.11, 3.12, 3.x
 
 ## Testing
 
