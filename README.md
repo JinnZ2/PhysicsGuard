@@ -206,6 +206,10 @@ The one rule specific to this repo: **when you supersede something, log it.**
 CC0 1.0 Universal. Public domain. Free to use, fork, extend.
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
